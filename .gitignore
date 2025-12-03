@@ -1,0 +1,4 @@
+# ignore ide files
+.idea/
+# dont commit the input.
+input
