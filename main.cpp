@@ -3,7 +3,8 @@
 // gives me a pointer to an array with our input.
 std::string GetInput() {
     // Something is wack if its over 8kb, and I have no better way to find length without tutorials.
-    const int16_t maxLength = 8192;
+    // Update: it was over 8kb. I still don't know a better way to get the length.
+    const uint16_t maxLength = 8192*4;
 
     FILE *file = fopen("../input", "r");
 
